@@ -1,3 +1,4 @@
+
 import time
 import os
 
@@ -62,6 +63,10 @@ def selection_sort(arr):
                 min_index = j
 
         arr[i], arr[min_index] = arr[min_index], arr[i]
+
+            #temp = arr[i]
+                # arr[i] = arr[min_index]
+                # arr[min_index] = temp
 
         display_array(
             arr,
